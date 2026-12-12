@@ -11,3 +11,12 @@ I build open tools for comparing AI models and for working with coding agents.
 
 - [**already-been-built**](https://github.com/manuelpaulo/already-been-built): already been built? Don't reinvent the wheel: check before your agent builds it. Agent skill for Claude Code, Codex, Cursor and more.
 - [**pause**](https://github.com/manuelpaulo/pause): one plan before your coding agent's first source-code edit. Claude Code plugin implementing the PAUSE paper.
+
+**Papers without code, implemented** (Claude Code plugins and agent skills, each tested with real runs)
+
+- [**claude-code-subtract**](https://github.com/manuelpaulo/claude-code-subtract): give Claude Code only the tools your project uses ([arXiv:2612.08852](https://arxiv.org/abs/2612.08852)).
+- [**just-the-fix**](https://github.com/manuelpaulo/just-the-fix): your coding agent writes too much code; ask for the minimal change ([arXiv:2612.04613](https://arxiv.org/abs/2612.04613)).
+- [**check-the-claim**](https://github.com/manuelpaulo/check-the-claim): "nothing calls it anyway"? Your agent checks before acting ([arXiv:2612.01056](https://arxiv.org/abs/2612.01056)).
+- [**slop-monitor**](https://github.com/manuelpaulo/slop-monitor): clean up when the diff grows, not once at the end ([arXiv:2612.01914](https://arxiv.org/abs/2612.01914)).
+- [**skill-shape**](https://github.com/manuelpaulo/skill-shape): check a SKILL.md for the parts that make it work ([arXiv:2612.12725](https://arxiv.org/abs/2612.12725)).
+- [**repro-first**](https://github.com/manuelpaulo/repro-first): reproduce the bug before the fix, run it again after ([arXiv:2612.12229](https://arxiv.org/abs/2612.12229)).
