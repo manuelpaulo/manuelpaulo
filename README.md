@@ -28,3 +28,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**escrow-hook**](https://github.com/manuelpaulo/escrow-hook): after untrusted reads, your agent only acts on targets you named ([arXiv:2612.15274](https://arxiv.org/abs/2612.15274)).
 - [**review-by-exception**](https://github.com/manuelpaulo/review-by-exception): agents write code faster than you can review it; review the checks instead ([arXiv:2612.01434](https://arxiv.org/abs/2612.01434)).
 - [**no-detour**](https://github.com/manuelpaulo/no-detour): once an action is denied, its effect stays denied, whatever the tool ([arXiv:2611.37500](https://arxiv.org/abs/2611.37500)).
+- [**rule-wording**](https://github.com/manuelpaulo/rule-wording): same rule, different wording, 72% vs 17% compliance; lint your AGENTS.md and CLAUDE.md ([arXiv:2611.04367](https://arxiv.org/abs/2611.04367)).
