@@ -24,3 +24,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**fail-closed**](https://github.com/manuelpaulo/fail-closed): security hooks that block when they break ([arXiv:2612.16477](https://arxiv.org/abs/2612.16477)).
 - [**rebill-check**](https://github.com/manuelpaulo/rebill-check): find the context your coding agent paid for twice ([arXiv:2612.11850](https://arxiv.org/abs/2612.11850)).
 - [**check-your-notes**](https://github.com/manuelpaulo/check-your-notes): notes are records, not sources ([arXiv:2612.11030](https://arxiv.org/abs/2612.11030)).
+- [**gate-diff**](https://github.com/manuelpaulo/gate-diff): did that edit weaken your safety gate? Test behaviour, not presence ([arXiv:2612.08369](https://arxiv.org/abs/2612.08369)).
