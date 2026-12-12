@@ -33,3 +33,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**judge-flip**](https://github.com/manuelpaulo/judge-flip): counterfactual evidence audit for LLM judges: swap the decisive evidence, does the verdict flip? ([arXiv:2612.06967](https://arxiv.org/abs/2612.06967)).
 - [**option-order**](https://github.com/manuelpaulo/option-order): shuffle the options and the answer changes; flip rate × positional skew for multiple-choice evals ([arXiv:2610.20993](https://arxiv.org/abs/2610.20993)).
 - [**flip-retention**](https://github.com/manuelpaulo/flip-retention): sycophancy without an answer key: do flips under pushback persist? ([arXiv:2612.10749](https://arxiv.org/abs/2612.10749)).
+- [**anchor-check**](https://github.com/manuelpaulo/anchor-check): act on an LLM decision only when an independent check agrees; escalate the rest; replay any decision ([arXiv:2611.25818](https://arxiv.org/abs/2611.25818)).
