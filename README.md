@@ -25,3 +25,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**rebill-check**](https://github.com/manuelpaulo/rebill-check): find the context your coding agent paid for twice ([arXiv:2612.11850](https://arxiv.org/abs/2612.11850)).
 - [**check-your-notes**](https://github.com/manuelpaulo/check-your-notes): notes are records, not sources ([arXiv:2612.11030](https://arxiv.org/abs/2612.11030)).
 - [**gate-diff**](https://github.com/manuelpaulo/gate-diff): did that edit weaken your safety gate? Test behaviour, not presence ([arXiv:2612.08369](https://arxiv.org/abs/2612.08369)).
+- [**escrow-hook**](https://github.com/manuelpaulo/escrow-hook): after untrusted reads, your agent only acts on targets you named ([arXiv:2612.15274](https://arxiv.org/abs/2612.15274)).
