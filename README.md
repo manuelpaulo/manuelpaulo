@@ -31,3 +31,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**rule-wording**](https://github.com/manuelpaulo/rule-wording): same rule, different wording, 72% vs 17% compliance; lint your AGENTS.md and CLAUDE.md ([arXiv:2611.04367](https://arxiv.org/abs/2611.04367)).
 - [**review-trail**](https://github.com/manuelpaulo/review-trail): review notes from the agent's own session, with its claims checked against the record ([arXiv:2611.40622](https://arxiv.org/abs/2611.40622)).
 - [**judge-flip**](https://github.com/manuelpaulo/judge-flip): counterfactual evidence audit for LLM judges: swap the decisive evidence, does the verdict flip? ([arXiv:2612.06967](https://arxiv.org/abs/2612.06967)).
+- [**option-order**](https://github.com/manuelpaulo/option-order): shuffle the options and the answer changes; flip rate × positional skew for multiple-choice evals ([arXiv:2610.20993](https://arxiv.org/abs/2610.20993)).
