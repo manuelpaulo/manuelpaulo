@@ -34,3 +34,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**option-order**](https://github.com/manuelpaulo/option-order): shuffle the options and the answer changes; flip rate × positional skew for multiple-choice evals ([arXiv:2610.20993](https://arxiv.org/abs/2610.20993)).
 - [**flip-retention**](https://github.com/manuelpaulo/flip-retention): sycophancy without an answer key: do flips under pushback persist? ([arXiv:2612.10749](https://arxiv.org/abs/2612.10749)).
 - [**anchor-check**](https://github.com/manuelpaulo/anchor-check): act on an LLM decision only when an independent check agrees; escalate the rest; replay any decision ([arXiv:2611.25818](https://arxiv.org/abs/2611.25818)).
+- [**flag-act-gap**](https://github.com/manuelpaulo/flag-act-gap): asked if a tool result is correct the model says CORRUPTED, then uses it anyway ([arXiv:2612.04866](https://arxiv.org/abs/2612.04866)).
