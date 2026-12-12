@@ -20,3 +20,7 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**slop-monitor**](https://github.com/manuelpaulo/slop-monitor): clean up when the diff grows, not once at the end ([arXiv:2612.01914](https://arxiv.org/abs/2612.01914)).
 - [**skill-shape**](https://github.com/manuelpaulo/skill-shape): check a SKILL.md for the parts that make it work ([arXiv:2612.12725](https://arxiv.org/abs/2612.12725)).
 - [**repro-first**](https://github.com/manuelpaulo/repro-first): reproduce the bug before the fix, run it again after ([arXiv:2612.12229](https://arxiv.org/abs/2612.12229)).
+- [**handoff-receipt**](https://github.com/manuelpaulo/handoff-receipt): subagent reports that say what actually ran ([arXiv:2612.13980](https://arxiv.org/abs/2612.13980)).
+- [**fail-closed**](https://github.com/manuelpaulo/fail-closed): security hooks that block when they break ([arXiv:2612.16477](https://arxiv.org/abs/2612.16477)).
+- [**rebill-check**](https://github.com/manuelpaulo/rebill-check): find the context your coding agent paid for twice ([arXiv:2612.11850](https://arxiv.org/abs/2612.11850)).
+- [**check-your-notes**](https://github.com/manuelpaulo/check-your-notes): notes are records, not sources ([arXiv:2612.11030](https://arxiv.org/abs/2612.11030)).
