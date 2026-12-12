@@ -9,5 +9,5 @@ I build open tools for comparing AI models and for working with coding agents.
 
 **Coding agents**
 
-- [**prior-art**](https://github.com/manuelpaulo/prior-art): check what already exists before your agent builds it. Agent skill for Claude Code, Codex, Cursor and more.
+- [**already-been-built**](https://github.com/manuelpaulo/already-been-built): already been built? Don't reinvent the wheel: check before your agent builds it. Agent skill for Claude Code, Codex, Cursor and more.
 - [**pause**](https://github.com/manuelpaulo/pause): one plan before your coding agent's first source-code edit. Claude Code plugin implementing the PAUSE paper.
