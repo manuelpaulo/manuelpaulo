@@ -26,3 +26,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**check-your-notes**](https://github.com/manuelpaulo/check-your-notes): notes are records, not sources ([arXiv:2612.11030](https://arxiv.org/abs/2612.11030)).
 - [**gate-diff**](https://github.com/manuelpaulo/gate-diff): did that edit weaken your safety gate? Test behaviour, not presence ([arXiv:2612.08369](https://arxiv.org/abs/2612.08369)).
 - [**escrow-hook**](https://github.com/manuelpaulo/escrow-hook): after untrusted reads, your agent only acts on targets you named ([arXiv:2612.15274](https://arxiv.org/abs/2612.15274)).
+- [**review-by-exception**](https://github.com/manuelpaulo/review-by-exception): agents write code faster than you can review it; review the checks instead ([arXiv:2612.01434](https://arxiv.org/abs/2612.01434)).
