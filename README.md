@@ -30,3 +30,4 @@ I build open tools for comparing AI models and for working with coding agents.
 - [**no-detour**](https://github.com/manuelpaulo/no-detour): once an action is denied, its effect stays denied, whatever the tool ([arXiv:2611.37500](https://arxiv.org/abs/2611.37500)).
 - [**rule-wording**](https://github.com/manuelpaulo/rule-wording): same rule, different wording, 72% vs 17% compliance; lint your AGENTS.md and CLAUDE.md ([arXiv:2611.04367](https://arxiv.org/abs/2611.04367)).
 - [**review-trail**](https://github.com/manuelpaulo/review-trail): review notes from the agent's own session, with its claims checked against the record ([arXiv:2611.40622](https://arxiv.org/abs/2611.40622)).
+- [**judge-flip**](https://github.com/manuelpaulo/judge-flip): counterfactual evidence audit for LLM judges: swap the decisive evidence, does the verdict flip? ([arXiv:2612.06967](https://arxiv.org/abs/2612.06967)).
