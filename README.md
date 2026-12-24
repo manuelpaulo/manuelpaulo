@@ -1,6 +1,6 @@
 ### Hi, I'm Manuel 👋
 
-I build open tools for comparing AI models and for working with coding agents.
+I build open tools for comparing AI models, for working with coding agents, and indexes of what the open-source world is actually adopting.
 
 **AI model rankings**
 
@@ -11,6 +11,18 @@ I build open tools for comparing AI models and for working with coding agents.
 
 - [**already-been-built**](https://github.com/manuelpaulo/already-been-built): already been built? Don't reinvent the wheel: check before your agent builds it. Agent skill for Claude Code, Codex, Cursor and more.
 - [**pause**](https://github.com/manuelpaulo/pause): one plan before your coding agent's first source-code edit. Claude Code plugin implementing the PAUSE paper.
+- [**agent-receipt**](https://github.com/manuelpaulo/agent-receipt): a visual receipt of a coding-agent session — where the quota, context and time actually went. Local, no telemetry, no API key.
+- [**toolvisor-lite**](https://github.com/manuelpaulo/toolvisor-lite): speculative tool execution for agents — writes stay in a private session log until you commit them ([arXiv:2612.17637](https://arxiv.org/abs/2612.17637)).
+- [**skill-chunk-audit**](https://github.com/manuelpaulo/skill-chunk-audit): find the chunks of a skill that help, hurt or just take up space ([arXiv:2612.15898](https://arxiv.org/abs/2612.15898)).
+
+**Awesome lists & indexes**
+
+- [**awesome-mitnc**](https://github.com/manuelpaulo/awesome-mitnc): who adopted the MITNC-1.0 "MIT + NO CLAUDE" licence — 2,670 adopters indexed, 1,585 confirmed by their LICENSE file.
+- [**awesome-skydive-alternatives**](https://github.com/manuelpaulo/awesome-skydive-alternatives): open-source alternatives to OpenAI Skydive — 536 projects indexed, 34 compared in detail.
+
+**Playable demos**
+
+- [**world-before-pixels-lite**](https://github.com/manuelpaulo/world-before-pixels-lite): stage the physics before you generate the video — build a tiny physical scene, simulate what actually happens, export a control video + prompt pack. [▶ Live demo](https://manuelpaulo.github.io/world-before-pixels-lite/) ([arXiv:2612.37228](https://arxiv.org/abs/2612.37228))
 
 **Papers without code, implemented** (Claude Code plugins and agent skills, each tested with real runs)
 
