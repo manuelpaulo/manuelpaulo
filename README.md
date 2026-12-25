@@ -17,12 +17,14 @@ I build open tools for comparing AI models, for working with coding agents, and 
 
 **Awesome lists & indexes**
 
-- [**awesome-mitnc**](https://github.com/manuelpaulo/awesome-mitnc): who adopted the MITNC-1.0 "MIT + NO CLAUDE" licence — 2,670 adopters indexed, 1,585 confirmed by their LICENSE file.
+- [**awesome-mitnc**](https://github.com/manuelpaulo/awesome-mitnc): who adopted MITNC — MIT + No Capture (1.1, conduct-based, no company named) and the original 1.0 — 2,750 adopters indexed, 83 confirmed on 1.1.
 - [**awesome-skydive-alternatives**](https://github.com/manuelpaulo/awesome-skydive-alternatives): open-source alternatives to OpenAI Skydive — 536 projects indexed, 34 compared in detail.
 
 **Playable demos**
 
 - [**world-before-pixels-lite**](https://github.com/manuelpaulo/world-before-pixels-lite): stage the physics before you generate the video — build a tiny physical scene, simulate what actually happens, export a control video + prompt pack. [▶ Live demo](https://manuelpaulo.github.io/world-before-pixels-lite/) ([arXiv:2612.37228](https://arxiv.org/abs/2612.37228))
+
+- [**busy-agents-lab**](https://github.com/manuelpaulo/busy-agents-lab): hide classic psychology experiments inside an AI agent's workday and watch it act human. [▶ Live demo](https://manuelpaulo.github.io/busy-agents-lab/) ([arXiv:2612.39769](https://arxiv.org/abs/2612.39769))
 
 **Papers without code, implemented** (Claude Code plugins and agent skills, each tested with real runs)
 
