@@ -17,8 +17,8 @@ I build open tools for comparing AI models, for working with coding agents, and 
 
 **Awesome lists & indexes**
 
-- [**awesome-mitnc**](https://github.com/manuelpaulo/awesome-mitnc): who adopted MITNC — MIT + No Capture (1.1, conduct-based, no company named) and the original 1.0 — 2,750 adopters indexed, 83 confirmed on 1.1.
-- [**awesome-skydive-alternatives**](https://github.com/manuelpaulo/awesome-skydive-alternatives): open-source alternatives to OpenAI Skydive — 536 projects indexed, 34 compared in detail.
+- [**awesome-mitnc**](https://github.com/manuelpaulo/awesome-mitnc): who adopted MITNC — MIT + No Capture (1.1, conduct-based, no company named) and the original 1.0 — 3,080 adopters indexed, 85 on 1.1 (83 confirmed).
+- [**awesome-skydive-alternatives**](https://github.com/manuelpaulo/awesome-skydive-alternatives): open-source alternatives to OpenAI Skydive — 692 projects indexed, 37 compared in detail.
 
 **Playable demos**
 
