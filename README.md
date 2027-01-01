@@ -17,14 +17,16 @@ I build open tools for comparing AI models, for working with coding agents, and 
 
 **Awesome lists & indexes**
 
-- [**awesome-mitnc**](https://github.com/manuelpaulo/awesome-mitnc): who adopted MITNC — MIT + No Capture (1.1, conduct-based, no company named) and the original 1.0 — 3,080 adopters indexed, 85 on 1.1 (83 confirmed).
-- [**awesome-skydive-alternatives**](https://github.com/manuelpaulo/awesome-skydive-alternatives): open-source alternatives to OpenAI Skydive — 692 projects indexed, 37 compared in detail.
+- [**awesome-mitnc**](https://github.com/manuelpaulo/awesome-mitnc): who adopted MITNC — MIT + No Capture (1.1, conduct-based, no company named) and the original 1.0 — 4,274 adopters indexed, 989 on 1.1 (692 confirmed).
+- [**awesome-skydive-alternatives**](https://github.com/manuelpaulo/awesome-skydive-alternatives): open-source alternatives to OpenAI Skydive — 969 projects indexed, 42 compared in detail.
 
 **Playable demos**
 
 - [**world-before-pixels-lite**](https://github.com/manuelpaulo/world-before-pixels-lite): stage the physics before you generate the video — build a tiny physical scene, simulate what actually happens, export a control video + prompt pack. [▶ Live demo](https://manuelpaulo.github.io/world-before-pixels-lite/) ([arXiv:2612.37228](https://arxiv.org/abs/2612.37228))
 
 - [**busy-agents-lab**](https://github.com/manuelpaulo/busy-agents-lab): hide classic psychology experiments inside an AI agent's workday and watch it act human. [▶ Live demo](https://manuelpaulo.github.io/busy-agents-lab/) ([arXiv:2612.39769](https://arxiv.org/abs/2612.39769))
+
+- [**musicgo-lite**](https://github.com/manuelpaulo/musicgo-lite): compose music like a Go player — every note is a move with a live win-rate; branch, listen, rewrite the weakest passage. [▶ Live demo](https://manuelpaulo.github.io/musicgo-lite/) ([arXiv:2612.41009](https://arxiv.org/abs/2612.41009))
 
 **Papers without code, implemented** (Claude Code plugins and agent skills, each tested with real runs)
 
